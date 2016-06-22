@@ -53,14 +53,16 @@ Angular Material extends this directive library with a set of beautiful Material
 
 A standard HTML button might look something like this.
 
-<button>Click Me</button>
+`<button>Click Me</button>`
+
 An Angular Material button looks like this.
 
-<md-button>Click Me</md-button>
+`<md-button>Click Me</md-button>`
 And this is all that is needed to make a Material button. Now, there are several other options that are available for this directive such as theming it and raising it from the surface to imply importance.
 
-<md-button class="md-raised md-primary md-hue-1">Click Me</md-button>
-Services
+`<md-button class="md-raised md-primary md-hue-1">Click Me</md-button>`
+
+##Services
 
 Services are also core to Angular functionality. They are used to share code across the application. A common core service like $http is used and reused for data calls in Angular applications.
 
@@ -77,11 +79,12 @@ A toast is a small notification that slides in from the top of the screen and go
 
 In JavaScript,
 
-$mdToast.show(
+`$mdToast.show(
       $mdToast.simple('Simple Toast!')
         .position('left bottom')
         .hideDelay(3000)
-    );
+    );`
+
 This example shows a simple toast that pops up on the bottom left of the screen and retreats after 3 seconds.
 
 Some services can be personalized with custom templates. In this case, the $mdToast service can use a custom HTML template by using the md-toast directive.
@@ -101,11 +104,12 @@ Like what you're reading?Get the latest updates first.
 Enter your email address...
 Get Exclusive Updates
 No spam. Just great engineering and design posts.
-Configuring the Theme
+
+###Configuring the Theme
 
 Theming your project is a piece of cake. In the app.js file, set your desired palettes and hues using the Theming Provider service.
 
-angular.module('myApp', ['ngMaterial'])
+`angular.module('myApp', ['ngMaterial'])
 .config(function($mdThemingProvider) {
   $mdThemingProvider.theme('default')
     .primaryPalette(‘cyan’, {
@@ -117,17 +121,19 @@ angular.module('myApp', ['ngMaterial'])
     .accentPalette('amber')
     .warnPalette('red')
     .backgroundPalette('grey');
-});
-Using the Theme
+});`
+
+###Using the Theme
 
 To apply the theme to the components, set the class of the element to the desired palette and hue.
 
-<md-button class="md-primary">Click me</md-button>
+`<md-button class="md-primary">Click me</md-button>
 <md-button class="md-primary md-hue-1">Click me</md-button>
 <md-button class="md-primary md-hue-2">Click me</md-button>
 <md-button class="md-accent">or maybe me</md-button>
-<md-button class="md-warn">Careful</md-button>
-Layout
+<md-button class="md-warn">Careful</md-button>`
+
+###Layout
 
 Flexbox is the latest and greatest addition to responsive design and Angular Material comes packaged with it. If you are familiar with the Bootstrap grid system, then you should be able to catch on quickly. In fact, Bootstrap is switching to Flexbox in its upcoming release. It has the familiar rows and columns layout you have become accustomed to, but with much more. Learn how to use Flexbox with this tutorial or study the official documentation.
 
@@ -137,35 +143,52 @@ Flexbox is the latest and greatest addition to responsive design and Angular Mat
 
 Often in SPAs, pages need time to load data from the server. If the application shows a blank page during this time, users may think the application is broken and will leave. Let users know the data is loading with the Progress Linear directive. Users will know to wait when they see an animated progress bar indicating that something is happening. Alternatively, use the Progress Circular directive for a round indicator.
 
+![Progress Linear](https://assets.toptal.io/uploads/blog/image/91900/toptal-blog-image-1450877773571-e8d60aa0d293ce0c854e3f0598d31afe.gif)
+
 ### Date Picker
 
 The Date Picker directive makes choosing a date a clean, simple experience for the user and a true one-liner to write. Simply use md-datepicker and optionally confine the range with md-min-date and md-max-date and that’s it.
+
+![Date Picker](https://assets.toptal.io/uploads/blog/image/91901/toptal-blog-image-1450877807478-e5e72efa52abd2c49bac6551bcba8c8a.gif)
 
 ### Autocomplete
 
 Autocomplete provides a pleasant user experience by helping the user choose an option. It is what makes Google’s search engine the best. The Autocomplete directive adds this functionality to your application by completing a user’s words as they type. But the best part about this directive is customization. By filling your autocomplete with md-item-template you can give more meaning to the suggestions. For instance, if a user was searching for names in a company, the autocomplete could show the matching names with their picture and company role, giving a more robust user experience.
 
+![Autocomplete](https://assets.toptal.io/uploads/blog/image/91902/toptal-blog-image-1450877827955-1033fe0a69bd04ffe7880d7e2d8a340d.gif)
+
 ### Bottom Sheet
 
 The bottom sheet is a little menu that slides up from the bottom of your screen, covering content and taking focus. Originally intended to be used solely for mobile devices, the bottom sheet has been gaining popularity on larger screens. To use it, create a template with md-bottom-sheet containing either an md-grid or an md-list for a grid layout or list layout, respectively. Then call it with the Bottom Sheet service, $mdBottomSheet.show().
+
+![Bottom Sheet](https://assets.toptal.io/uploads/blog/image/91903/toptal-blog-image-1450877946084-de053d2963398243752c3f2a7c741b12.gif)
 
 ### Input
 
 Input forms are boring and have been since the beginning of the internet. But they don’t have to be! Give your inputs some flair with the Input directive. Wrap your input tag with md-input-container and watch it come to life. Watch as your placeholder animates into a floating label. Easily validate your input with instant, but subtle, color changes and warning messages. Input directive takes an element that is expected to be boring and delivers a pleasant surprise.
 
+![Input](https://assets.toptal.io/uploads/blog/image/91904/toptal-blog-image-1450877975585-7a68a0fb647931cab2ad1e96a8547587.gif)
+
 ### Toast
 
 The most aggravating user experience is not knowing what the application is doing. We ease this aggravation with toasters, or little unobtrusive notifications. In the olden days, when we sent a request to the server we waited on that page until the response came back before we could move on. User attention span has dropped drastically since then. In today’s SPAs, we click a button and expect to move along immediately, dealing with the server response when it comes. The Toast directive makes this a piece of cake. A toaster is summoned by simply using the Toast Service, $mdToast.show(), and setting the text, duration, and which corner to appear in. Make your own custom toaster with md-toast.
+
+![Toast](https://assets.toptal.io/uploads/blog/image/91905/toptal-blog-image-1450878056732-85b64b9c8776ed345937a4b0df1d5ec5.gif)
 
 ### Grid List
 
 Are your lists lacking pizazz? Grid lists are an alternative to standard list views. A grid list is best for presenting images, and is optimized for visual comprehension. It works by laying different sized tiles on a grid, giving a scattered, eclectic feel. The tile size and layout then respond to the screen size. This directive is sure to give your application an exciting and fun look.
 
+![Grid Lists](https://assets.toptal.io/uploads/blog/image/91906/toptal-blog-image-1450878074544-6ac0c91e0fa4d4f38361cde5b1356681.gif)
+
 ### Whiteframe
 
 The concept of space is the core of Material Design and its paper metaphor. Two sheets of paper in the same z-position (or depth), form a seam and must move together. Two overlapping sheets of paper, with different z-positions, form a step. They move independently of each other. To follow the design, we must be able to shift elements along the z-axis. Angular Material provides a simple way to do this. Using the Whiteframe directive, set the class to md-whiteframe-z{x}, where x is the units of depth up from the background. The larger the number, the larger the shadow cast by the paper.
+
+![Whiteframe](https://assets.toptal.io/uploads/blog/image/91907/toptal-blog-image-1450878190330-0daa1d104d2c1321767be2cd09eef50e.jpg)
 
 ### Sidenav
 
 Creating a side navigation menu has never been easier. The Sidenav directive places a navigation menu on either the left or right of the screen. Keeping mobile in mind, it swipes in and out as expected, or programmatically with a button click. A nice addition is the lock open feature. The side navigation can be set to lock open when the screen reaches a certain size. By setting the parameter md-is-locked-open=”$mdMedia(‘gt-sm’)” the menu will be tucked away on the phone but locked open on tablet and larger.
 
+![Sidenav](https://assets.toptal.io/uploads/blog/image/91908/toptal-blog-image-1450878262479-949e545f59cb3764998ee456fdc0360c.gif)
