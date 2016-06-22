@@ -1,4 +1,4 @@
-Vector Tiles
+##Vector Tiles
 
 [Mapbox Vector Tile Spec on Github ](https://github.com/mapbox/vector-tile-spec) | [Other vendors](https://github.com/mapbox/awesome-vector-tiles)
 
