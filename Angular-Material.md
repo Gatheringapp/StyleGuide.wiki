@@ -1,5 +1,7 @@
 * [Documentation](https://material.angularjs.org/1.0.7/api/service/$mdDialog)
 * [Starter Kit](https://github.com/angular/material-start)
+* [Dribble](https://dribbble.com/search?q=material)
+* [Behance](https://www.behance.net/search?search=material)
 
 ##What is Material Design?
 
